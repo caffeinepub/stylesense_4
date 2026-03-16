@@ -1,0 +1,18 @@
+{
+  "frontend/src/App.tsx": "Main application component that renders all sections of the StyleSense website in sequence, including hero, problem, solution, how it works, AI form, features, impact, tech stack, future scope, and footer.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with animated headline \"Your Style Isn't Random. Our AI Knows Why.\", sub-headline, and CTA button that smoothly scrolls to the AI recommendation form.",
+  "frontend/src/components/ProblemSection.tsx": "Scroll-reveal section displaying \"Too many choices. Too little confidence.\" with dramatic typography, generous spacing, and supporting visual in a split-layout design.",
+  "frontend/src/components/SolutionSection.tsx": "Split-layout section explaining StyleSense's AI-powered personalization with animated text and visual, featuring scroll-triggered animations.",
+  "frontend/src/components/HowItWorksSection.tsx": "Three interactive cards (Choose Occasion, Pick Your Style, AI Creates the Outfit) with hover effects and sequential scroll-triggered animations, fixed with proper trailing commas in array definition.",
+  "frontend/src/components/AIRecommendationForm.tsx": "Interactive fashion quiz form with occasion selector, style buttons, color mood picker, and budget slider that displays loading state and results upon submission.",
+  "frontend/src/components/LoadingState.tsx": "Elegant loading animation component displaying \"Styling your look...\" message with animated sparkles icon and pulsing effects.",
+  "frontend/src/components/OutfitResults.tsx": "Results display component showing AI-generated outfit with image, user preferences summary, and stylist-style explanation text.",
+  "frontend/src/components/WhyStyleSenseSection.tsx": "Three animated feature cards highlighting Generative AI Styling, Personalized Fashion Sense, and Reduced Choice Overload with scroll-reveal animations.",
+  "frontend/src/components/ImpactSection.tsx": "Business and social impact section with large typography emphasizing better shopping decisions, confidence in fashion choices, and sustainable styling habits, updated to use Tailwind v3 class names.",
+  "frontend/src/components/TechStackSection.tsx": "Visual icon grid displaying technologies (React, TypeScript, Tailwind CSS, Motoko, Internet Computer) with hover tooltips revealing descriptions.",
+  "frontend/src/components/FutureScopeSection.tsx": "Cinematic carousel section featuring future features (Virtual Try-On, Trend Forecasting, AI Wardrobe Planner) with smooth scrolling interaction.",
+  "frontend/src/components/Footer.tsx": "Footer component with StyleSense branding, copyright notice, and attribution link to caffeine.ai with UTM tracking parameters.",
+  "frontend/src/hooks/useScrollReveal.ts": "Custom React hook using Intersection Observer API to detect when elements enter viewport and trigger scroll-based animations.",
+  "frontend/src/index.css": "Global styles with luxury fashion color palette (ivory, beige, charcoal, pastels), custom shadows, glassmorphism effects, hero animations, and smooth scroll behavior.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with luxury fashion color palette, Playfair Display serif font, custom shadows (soft, luxury), and design tokens for the StyleSense aesthetic."
+}

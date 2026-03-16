@@ -1,0 +1,373 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "StyleSense Fashion AI Website Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create full-screen hero section with animated headline and CTA that scrolls to AI form",
+      "acceptanceCriteria": [
+        "Hero section occupies full viewport height",
+        "Headline animates on page load",
+        "CTA button has smooth hover animation",
+        "Clicking CTA smoothly scrolls to the AI recommendation form section"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create hero section component with full-screen layout, animated headline 'Your Style Isn't Random. Our AI Knows Why.', sub-headline 'A generative AI stylist that understands your occasion, mood, and personality.', and 'Style Me with AI' CTA button. Use background image from frontend/public/assets/generated/hero-bg.dim_1920x1080.png. Implement smooth scroll behavior to AI form on CTA click. Apply luxury design system with ivory/beige color palette."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HeroSection component at the top of the main app layout. Ensure component is wired into the application structure."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Add CSS keyframes for headline entrance animation and global smooth scroll behavior. Define luxury color palette CSS variables (ivory, beige, soft black, charcoal, muted pastels)."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement scroll-reveal story section 'The Problem' with dramatic typography",
+      "acceptanceCriteria": [
+        "Text fades in or slides in when section enters viewport",
+        "Typography is large and dramatic with luxury fashion aesthetic",
+        "Section has generous white space around content"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProblemSection.tsx",
+          "operation": "create",
+          "description": "Create scroll-reveal section displaying 'Too many choices. Too little confidence.' with dramatic typography and generous spacing. Use frontend/public/assets/generated/problem-visual.dim_800x600.png as supporting visual. Implement intersection observer for scroll-triggered fade-in animation. Apply luxury aesthetic with large typography and white space."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ProblemSection component below HeroSection in the main layout flow."
+        },
+        {
+          "path": "frontend/src/hooks/useScrollReveal.ts",
+          "operation": "create",
+          "description": "Create reusable hook using Intersection Observer API to detect when elements enter viewport. Return visibility state for triggering animations. This hook will be used across multiple scroll-animated sections."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create scroll-animated solution section with split-layout design explaining AI personalization",
+      "acceptanceCriteria": [
+        "Section uses split layout (text on one side, visual element on other)",
+        "Content animates into view on scroll",
+        "Explains AI personalization capability clearly",
+        "Maintains luxury aesthetic with proper spacing"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SolutionSection.tsx",
+          "operation": "create",
+          "description": "Create 'The Solution – StyleSense' section with split-layout (text explaining generative AI personalization on one side, visual on other). Use frontend/public/assets/generated/solution-visual.dim_1200x800.png. Implement scroll-triggered animation using useScrollReveal hook. Apply luxury design system with soft gradients and proper spacing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render SolutionSection component below ProblemSection in the layout sequence."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Build 'How It Works' section with three interactive animated cards",
+      "acceptanceCriteria": [
+        "Three cards displayed in responsive grid layout",
+        "Each card has hover interaction (scale, shadow, or other effect)",
+        "Cards animate sequentially when scrolled into view",
+        "Cards maintain elegant, minimal design aesthetic"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HowItWorksSection.tsx",
+          "operation": "create",
+          "description": "Create section with three cards: 'Choose Occasion' (using frontend/public/assets/generated/icon-occasion.dim_256x256.png), 'Pick Your Style' (using frontend/public/assets/generated/icon-style.dim_256x256.png), and 'AI Creates the Outfit' (using frontend/public/assets/generated/icon-ai-outfit.dim_256x256.png). Implement responsive grid, hover effects (scale/shadow), and sequential scroll-triggered animations using useScrollReveal hook. Apply luxury aesthetic."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HowItWorksSection component below SolutionSection in the layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Create interactive AI outfit recommendation form with occasion, style, and preference inputs",
+      "acceptanceCriteria": [
+        "Form includes occasion dropdown with multiple options",
+        "Style preferences shown as selectable button group",
+        "Color mood picker or budget slider included as interactive input",
+        "Form has elegant, fashion-magazine aesthetic",
+        "All inputs have proper validation"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AIRecommendationForm.tsx",
+          "operation": "create",
+          "description": "Create interactive form component with: occasion selector dropdown, style preference buttons (minimal, trendy, ethnic, streetwear), and color mood picker or budget slider. Implement form validation and state management. Apply luxury design system. Add id attribute to section for scroll targeting from hero CTA."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render AIRecommendationForm component below HowItWorksSection. Ensure it has proper id for scroll targeting from hero section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement animated loading state and AI-generated outfit results display",
+      "acceptanceCriteria": [
+        "Loading animation displays immediately on form submission",
+        "Loading state has elegant animation (spinner, fade, or motion)",
+        "Backend generates outfit recommendation based on form inputs",
+        "Results display with outfit details and stylist explanation",
+        "Transition from loading to results is smooth"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AIRecommendationForm.tsx",
+          "operation": "modify",
+          "description": "Add form submission handler that displays loading state with 'Styling your look…' message and elegant animation. On completion, display results section with outfit details and stylist explanation. Use frontend/public/assets/generated/outfit-sample.dim_600x800.png for sample outfit visualization. Implement smooth transition between loading and results states."
+        },
+        {
+          "path": "frontend/src/components/LoadingState.tsx",
+          "operation": "create",
+          "description": "Create reusable loading component with elegant animation (spinner or motion effect) and 'Styling your look…' message. Apply luxury aesthetic with soft animations."
+        },
+        {
+          "path": "frontend/src/components/OutfitResults.tsx",
+          "operation": "create",
+          "description": "Create results display component showing AI-generated outfit suggestion with stylist-style explanation text. Use outfit sample image and format results with luxury aesthetic. Include outfit details and personalized explanation based on form inputs."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Create 'Why StyleSense' section with three animated feature cards",
+      "acceptanceCriteria": [
+        "Three feature cards with titles and descriptions",
+        "Cards animate on scroll into view",
+        "Consistent with overall luxury aesthetic",
+        "Responsive layout for mobile and desktop"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhyStyleSenseSection.tsx",
+          "operation": "create",
+          "description": "Create section with three cards: 'Generative AI Styling' (using frontend/public/assets/generated/feature-ai.dim_400x400.png), 'Personalized Fashion Sense' (using frontend/public/assets/generated/feature-personalized.dim_400x400.png), and 'Reduced Choice Overload' (using frontend/public/assets/generated/feature-choice.dim_400x400.png). Implement scroll-triggered animations using useScrollReveal hook. Apply responsive grid layout and luxury aesthetic."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render WhyStyleSenseSection component below AIRecommendationForm section in the layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Build 'Business & Social Impact' section with clean design and large typography",
+      "acceptanceCriteria": [
+        "Section features large, dramatic typography",
+        "Three impact points clearly communicated",
+        "Generous white space and clean layout",
+        "Maintains elegant, aspirational tone"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ImpactSection.tsx",
+          "operation": "create",
+          "description": "Create section emphasizing 'Better shopping decisions', 'Confidence in fashion choices', and 'Sustainable styling habits' using large dramatic typography. Apply clean layout with generous white space and luxury aesthetic. Use scroll-reveal animation."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ImpactSection component below WhyStyleSenseSection in the layout flow."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Create visual technology stack section with icon grid and hover reveals",
+      "acceptanceCriteria": [
+        "Technologies displayed as icon grid or horizontal scrollable layout",
+        "Each technology has icon or visual representation",
+        "Hover reveals explanatory tooltip or overlay",
+        "Design is creative and engaging, not table-based",
+        "Includes relevant tech stack items (React, Motoko, Internet Computer)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TechStackSection.tsx",
+          "operation": "create",
+          "description": "Create visual icon grid or horizontal scroll layout displaying technologies (React, TypeScript, Tailwind CSS, Motoko, Internet Computer). Implement hover interactions that reveal short explanations via tooltips or overlays. Avoid table layouts. Apply luxury aesthetic with creative, engaging design."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render TechStackSection component below ImpactSection in the layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement cinematic 'Future Scope' section with horizontal scroll or carousel",
+      "acceptanceCriteria": [
+        "Section uses horizontal scroll or carousel mechanism",
+        "Three future features displayed as cards or panels",
+        "Smooth scrolling or swiping interaction",
+        "Cinematic, high-end visual treatment",
+        "Works on both desktop and mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FutureScopeSection.tsx",
+          "operation": "create",
+          "description": "Create cinematic horizontal scroll or carousel section featuring 'Virtual Try-On', 'Trend Forecasting', and 'AI Wardrobe Planner' as cards or panels. Implement smooth scrolling/swiping for desktop and mobile. Apply high-end visual treatment with luxury aesthetic."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render FutureScopeSection component below TechStackSection in the layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Apply luxury fashion design system with consistent color palette, typography, and visual effects",
+      "acceptanceCriteria": [
+        "Consistent color palette applied across all sections",
+        "Typography feels luxurious and modern",
+        "Soft gradients and shadows used tastefully",
+        "Glassmorphism effects applied where appropriate",
+        "Overall aesthetic is cohesive and high-end"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global design system including color palette CSS variables (ivory, beige, soft black, charcoal, muted pastels), luxury typography styles, soft gradient utilities, subtle shadow styles, and glassmorphism effect classes. Ensure consistent application across all components."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind configuration with custom color palette (ivory, beige, soft black, charcoal, muted pastels), luxury font families, custom shadow utilities, and gradient definitions. Configure theme to support luxury fashion aesthetic throughout the application."
+        }
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "summary": "Implement smooth scroll-based animations and micro-interactions throughout the site",
+      "acceptanceCriteria": [
+        "Smooth scroll behavior enabled globally",
+        "Elements animate on scroll into view",
+        "Hover states are polished and responsive",
+        "Click interactions have feedback animations",
+        "White space creates breathing room between sections",
+        "Animations are performant and not jarring"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Enable smooth scroll behavior globally. Define reusable animation keyframes for scroll-triggered effects, hover states, and click feedback. Ensure animations are performant and subtle. Add utility classes for generous white space and clean layouts."
+        },
+        {
+          "path": "frontend/src/hooks/useScrollReveal.ts",
+          "operation": "modify",
+          "description": "Enhance scroll reveal hook with configurable animation options (fade, slide, scale) and threshold settings. Ensure performant implementation using Intersection Observer API."
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Ensure full responsiveness with optimized layouts for mobile and desktop",
+      "acceptanceCriteria": [
+        "All sections adapt gracefully to mobile screens",
+        "Touch interactions work properly on mobile",
+        "Typography scales appropriately across devices",
+        "Grid layouts reflow for smaller screens",
+        "Navigation and interactions are thumb-friendly on mobile"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Add responsive breakpoints for mobile and desktop. Ensure hero scales properly on smaller screens with appropriate typography sizing and button placement."
+        },
+        {
+          "path": "frontend/src/components/HowItWorksSection.tsx",
+          "operation": "modify",
+          "description": "Implement responsive grid that stacks cards vertically on mobile and displays horizontally on desktop. Ensure touch interactions work properly."
+        },
+        {
+          "path": "frontend/src/components/WhyStyleSenseSection.tsx",
+          "operation": "modify",
+          "description": "Add responsive breakpoints for card grid, ensuring proper stacking and spacing on mobile devices."
+        },
+        {
+          "path": "frontend/src/components/AIRecommendationForm.tsx",
+          "operation": "modify",
+          "description": "Optimize form layout for mobile with thumb-friendly input sizes and proper spacing. Ensure dropdowns and buttons are easily tappable on touch devices."
+        },
+        {
+          "path": "frontend/src/components/FutureScopeSection.tsx",
+          "operation": "modify",
+          "description": "Ensure horizontal scroll/carousel works smoothly on mobile with touch swipe gestures. Optimize card sizing for smaller screens."
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Render generated fashion imagery as static assets throughout the site",
+      "acceptanceCriteria": [
+        "Images loaded from frontend/public/assets/generated directory",
+        "Hero section displays generated background or visual",
+        "Section visuals enhance storytelling",
+        "Outfit recommendation results display generated imagery",
+        "All images are optimized and load efficiently"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Ensure hero background image frontend/public/assets/generated/hero-bg.dim_1920x1080.png is properly loaded and displayed with optimized rendering."
+        },
+        {
+          "path": "frontend/src/components/ProblemSection.tsx",
+          "operation": "modify",
+          "description": "Verify frontend/public/assets/generated/problem-visual.dim_800x600.png is properly integrated and enhances the section storytelling."
+        },
+        {
+          "path": "frontend/src/components/SolutionSection.tsx",
+          "operation": "modify",
+          "description": "Confirm frontend/public/assets/generated/solution-visual.dim_1200x800.png is correctly displayed in split-layout design."
+        },
+        {
+          "path": "frontend/src/components/HowItWorksSection.tsx",
+          "operation": "modify",
+          "description": "Verify card icons are loaded from frontend/public/assets/generated/icon-occasion.dim_256x256.png, frontend/public/assets/generated/icon-style.dim_256x256.png, and frontend/public/assets/generated/icon-ai-outfit.dim_256x256.png with proper sizing and optimization."
+        },
+        {
+          "path": "frontend/src/components/OutfitResults.tsx",
+          "operation": "modify",
+          "description": "Ensure frontend/public/assets/generated/outfit-sample.dim_600x800.png is displayed in results with proper loading optimization."
+        },
+        {
+          "path": "frontend/src/components/WhyStyleSenseSection.tsx",
+          "operation": "modify",
+          "description": "Verify feature images frontend/public/assets/generated/feature-ai.dim_400x400.png, frontend/public/assets/generated/feature-personalized.dim_400x400.png, and frontend/public/assets/generated/feature-choice.dim_400x400.png are properly loaded and displayed in cards."
+        }
+      ]
+    }
+  ]
+}

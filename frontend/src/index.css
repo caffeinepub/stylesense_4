@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        
+        /* Luxury Fashion Color Palette - Light Mode */
+        --ivory: 0.98 0.01 60;
+        --beige: 0.92 0.02 70;
+        --soft-black: 0.25 0 0;
+        --charcoal: 0.18 0 0;
+        --pastel-pink: 0.85 0.08 15;
+        --pastel-blue: 0.82 0.06 220;
+        --pastel-lavender: 0.80 0.07 280;
+        
+        --background: var(--ivory);
+        --foreground: var(--charcoal);
+        --card: 1 0 0;
+        --card-foreground: var(--charcoal);
+        --popover: 1 0 0;
+        --popover-foreground: var(--charcoal);
+        --primary: var(--charcoal);
+        --primary-foreground: var(--ivory);
+        --secondary: var(--beige);
+        --secondary-foreground: var(--charcoal);
+        --muted: var(--beige);
+        --muted-foreground: var(--soft-black);
+        --accent: var(--beige);
+        --accent-foreground: var(--charcoal);
+        --destructive: 0.577 0.245 27.325;
+        --destructive-foreground: 0.985 0 0;
+        --border: 0.85 0.01 60;
+        --input: 0.85 0.01 60;
+        --ring: var(--charcoal);
+        --chart-1: 0.646 0.222 41.116;
+        --chart-2: 0.6 0.118 184.704;
+        --chart-3: 0.398 0.07 227.392;
+        --chart-4: 0.828 0.189 84.429;
+        --chart-5: 0.769 0.188 70.08;
+    }
+
+    .dark {
+        --background: var(--charcoal);
+        --foreground: var(--ivory);
+        --card: var(--soft-black);
+        --card-foreground: var(--ivory);
+        --popover: var(--soft-black);
+        --popover-foreground: var(--ivory);
+        --primary: var(--ivory);
+        --primary-foreground: var(--charcoal);
+        --secondary: var(--soft-black);
+        --secondary-foreground: var(--ivory);
+        --muted: var(--soft-black);
+        --muted-foreground: 0.708 0 0;
+        --accent: 0.371 0 0;
+        --accent-foreground: var(--ivory);
+        --destructive: 0.704 0.191 22.216;
+        --destructive-foreground: var(--charcoal);
+        --border: 1 0 0 / 10%;
+        --input: 1 0 0 / 15%;
+        --ring: 0.556 0 0;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer utilities {
+    /* Custom color utilities */
+    .bg-ivory {
+        background-color: oklch(var(--ivory));
+    }
+    
+    .bg-beige {
+        background-color: oklch(var(--beige));
+    }
+    
+    .bg-soft-black {
+        background-color: oklch(var(--soft-black));
+    }
+    
+    .bg-charcoal {
+        background-color: oklch(var(--charcoal));
+    }
+    
+    .text-ivory {
+        color: oklch(var(--ivory));
+    }
+    
+    .text-beige {
+        color: oklch(var(--beige));
+    }
+    
+    .text-soft-black {
+        color: oklch(var(--soft-black));
+    }
+    
+    .text-charcoal {
+        color: oklch(var(--charcoal));
+    }
+    
+    .text-pastel-pink {
+        color: oklch(var(--pastel-pink));
+    }
+    
+    .text-pastel-blue {
+        color: oklch(var(--pastel-blue));
+    }
+    
+    .from-pastel-pink {
+        --tw-gradient-from: oklch(var(--pastel-pink));
+    }
+    
+    .to-pastel-blue {
+        --tw-gradient-to: oklch(var(--pastel-blue));
+    }
+    
+    .from-pastel-blue {
+        --tw-gradient-from: oklch(var(--pastel-blue));
+    }
+    
+    .to-pastel-lavender {
+        --tw-gradient-to: oklch(var(--pastel-lavender));
+    }
+    
+    .from-pastel-lavender {
+        --tw-gradient-from: oklch(var(--pastel-lavender));
+    }
+    
+    .border-charcoal {
+        border-color: oklch(var(--charcoal));
+    }
+
+    /* Custom shadows */
+    .shadow-soft {
+        box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.08);
+    }
+    
+    .shadow-luxury {
+        box-shadow: 0 12px 48px -8px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Glassmorphism */
+    .glass-card {
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+    }
+}
+
+@layer components {
+    /* Hero animations */
+    .hero-headline {
+        animation: fadeInUp 1.2s ease-out forwards;
+        opacity: 0;
+    }
+    
+    .hero-subheadline {
+        animation: fadeInUp 1.2s ease-out 0.3s forwards;
+        opacity: 0;
+    }
+    
+    .cta-button {
+        animation: fadeInUp 1.2s ease-out 0.6s forwards;
+        opacity: 0;
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}

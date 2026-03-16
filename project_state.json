@@ -1,0 +1,190 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "StyleSense – A Generative AI Powered Fashion Recommendation System. High-end, interactive fashion-tech website with luxury digital experience, scroll-based animations, and AI-powered outfit recommendations.",
+  "architectural_notes": [
+    "Fashion-magazine editorial design with luxury aesthetic",
+    "Scroll-based animations and micro-interactions throughout",
+    "Color palette: ivory, beige, soft black, charcoal, muted pastels",
+    "Modern CSS (Flexbox, Grid) with smooth transitions",
+    "Fully responsive design (mobile + desktop)",
+    "Emotion-driven UI prioritizing experience over technical presentation"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Luxury fashion abstract background with soft gradients in ivory and beige tones (hero-bg.dim_1920x1080.png)\n- Minimal elegant fashion illustration for 'The Problem' section (problem-visual.dim_800x600.png)\n- Split-screen fashion AI concept visual with modern aesthetic (solution-visual.dim_1200x800.png)\n- Stylized icon for 'Choose Occasion' card (icon-occasion.dim_256x256.png)\n- Stylized icon for 'Pick Your Style' card (icon-style.dim_256x256.png)\n- Stylized icon for 'AI Creates the Outfit' card (icon-ai-outfit.dim_256x256.png)\n- Sample AI-generated outfit visualization showing coordinated clothing items (outfit-sample.dim_600x800.png)\n- Abstract visual for 'Generative AI Styling' feature (feature-ai.dim_400x400.png)\n- Abstract visual for 'Personalized Fashion Sense' feature (feature-personalized.dim_400x400.png)\n- Abstract visual for 'Reduced Choice Overload' feature (feature-choice.dim_400x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-full-screen-hero-section-with-animated-headline-your-style-isn-t-random-our-ai-knows-why-sub-headline-a-generative-ai-stylist-that-understands-your-occasion-mood-and-personality-and-a-primary-cta-button-style-me-with-ai-with-hover-animation-that-scrolls-to-the-ai-recommendation-form",
+      "title": "Create a full-screen hero section with animated headline 'Your Style Isn't Random. Our AI Knows Why.', sub-headline 'A generative AI stylist that understands your occasion, mood, and personality.', and a primary CTA button 'Style Me with AI' with hover animation that scrolls to the AI recommendation form",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-scroll-based-story-section-the-problem-that-reveals-minimal-text-too-many-choices-too-little-confidence-with-dramatic-typography-and-generous-spacing-as-user-scrolls-into-view",
+      "title": "Implement scroll-based story section 'The Problem' that reveals minimal text 'Too many choices. Too little confidence.' with dramatic typography and generous spacing as user scrolls into view",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-scroll-based-story-section-the-solution-stylesense-with-split-layout-design-featuring-animated-text-explaining-how-generative-ai-creates-personalized-outfits-animated-on-scroll",
+      "title": "Create scroll-based story section 'The Solution – StyleSense' with split-layout design featuring animated text explaining how Generative AI creates personalized outfits, animated on scroll",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-how-it-works-section-with-three-interactive-animated-cards-choose-occasion-pick-your-style-and-ai-creates-the-outfit-that-react-on-hover-and-animate-on-scroll-into-view",
+      "title": "Build 'How It Works' section with three interactive animated cards: 'Choose Occasion', 'Pick Your Style', and 'AI Creates the Outfit' that react on hover and animate on scroll into view",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-interactive-ai-outfit-recommendation-form-with-occasion-selector-dropdown-style-preference-buttons-minimal-trendy-ethnic-streetwear-and-color-mood-picker-or-budget-slider",
+      "title": "Create interactive AI Outfit Recommendation form with occasion selector dropdown, style preference buttons (minimal, trendy, ethnic, streetwear), and color mood picker or budget slider",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-animated-loading-state-displaying-styling-your-look-when-ai-recommendation-form-is-submitted-followed-by-display-of-ai-generated-outfit-suggestion-with-stylist-style-explanation-text",
+      "title": "Implement animated loading state displaying 'Styling your look…' when AI recommendation form is submitted, followed by display of AI-generated outfit suggestion with stylist-style explanation text",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-why-stylesense-section-with-three-animated-cards-highlighting-generative-ai-styling-personalized-fashion-sense-and-reduced-choice-overload",
+      "title": "Create 'Why StyleSense' section with three animated cards highlighting 'Generative AI Styling', 'Personalized Fashion Sense', and 'Reduced Choice Overload'",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-business-social-impact-section-with-clean-design-and-large-typography-emphasizing-better-shopping-decisions-confidence-in-fashion-choices-and-sustainable-styling-habits",
+      "title": "Build 'Business & Social Impact' section with clean design and large typography emphasizing 'Better shopping decisions', 'Confidence in fashion choices', and 'Sustainable styling habits'",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-technology-stack-section-as-visual-icon-grid-or-horizontal-scroll-with-hover-interactions-that-reveal-short-technology-explanations-avoiding-traditional-table-layouts",
+      "title": "Create 'Technology Stack' section as visual icon grid or horizontal scroll with hover interactions that reveal short technology explanations, avoiding traditional table layouts",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-future-scope-section-with-cinematic-horizontal-scroll-or-carousel-featuring-virtual-try-on-trend-forecasting-and-ai-wardrobe-planner",
+      "title": "Implement 'Future Scope' section with cinematic horizontal scroll or carousel featuring 'Virtual Try-On', 'Trend Forecasting', and 'AI Wardrobe Planner'",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-luxury-fashion-design-system-throughout-entire-site-using-color-palette-of-ivory-beige-soft-black-charcoal-and-muted-pastels-with-stylish-modern-typography-soft-gradients-subtle-shadows-and-glassmorphism-effects-where-suitable",
+      "title": "Apply luxury fashion design system throughout entire site using color palette of ivory, beige, soft black, charcoal, and muted pastels with stylish modern typography, soft gradients, subtle shadows, and glassmorphism effects where suitable",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-smooth-scroll-based-animations-and-micro-interactions-on-hover-click-and-scroll-throughout-the-website-with-generous-white-space-and-clean-layouts",
+      "title": "Implement smooth scroll-based animations and micro-interactions on hover, click, and scroll throughout the website with generous white space and clean layouts",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-entire-website-is-fully-responsive-with-optimized-layouts-and-interactions-for-both-mobile-and-desktop-viewports",
+      "title": "Ensure entire website is fully responsive with optimized layouts and interactions for both mobile and desktop viewports",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-fashion-related-imagery-as-static-assets-from-frontend-public-assets-generated-including-hero-backgrounds-section-visuals-and-outfit-recommendation-imagery",
+      "title": "Render generated fashion-related imagery as static assets from frontend/public/assets/generated including hero backgrounds, section visuals, and outfit recommendation imagery",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with animated headline and CTA button",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Scroll-based story sections (The Problem, The Solution)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Interactive 'How It Works' cards with hover and scroll animations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "AI Outfit Recommendation quiz form with occasion, style, and color/budget inputs",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Animated loading state and AI-generated outfit display with stylist explanation",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Why StyleSense section with animated feature cards",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Business & Social Impact section with large typography",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Technology Stack visual presentation with icon grid and hover effects",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Future Scope section with horizontal scroll/carousel",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "StyleSense",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

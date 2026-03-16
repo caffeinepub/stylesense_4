@@ -1,0 +1,323 @@
+{
+  "kind": "build_request",
+  "title": "Build StyleSense Fashion AI Website",
+  "projectName": "StyleSense",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a full-screen hero section with animated headline 'Your Style Isn't Random. Our AI Knows Why.', sub-headline 'A generative AI stylist that understands your occasion, mood, and personality.', and a primary CTA button 'Style Me with AI' with hover animation that scrolls to the AI recommendation form",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Bold animated headline: 'Your Style Isn't Random. Our AI Knows Why.'",
+          "Primary CTA with hover animation: 'Style Me with AI'"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section occupies full viewport height",
+        "Headline animates on page load",
+        "CTA button has smooth hover animation",
+        "Clicking CTA smoothly scrolls to the AI recommendation form section"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement scroll-based story section 'The Problem' that reveals minimal text 'Too many choices. Too little confidence.' with dramatic typography and generous spacing as user scrolls into view",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Minimal text revealed on scroll: 'Too many choices. Too little confidence.'",
+          "Dramatic typography and spacing"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Text fades in or slides in when section enters viewport",
+        "Typography is large and dramatic with luxury fashion aesthetic",
+        "Section has generous white space around content"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create scroll-based story section 'The Solution – StyleSense' with split-layout design featuring animated text explaining how Generative AI creates personalized outfits, animated on scroll",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Split-layout with animated text and visuals",
+          "Explain how Generative AI creates personalized outfits"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section uses split layout (text on one side, visual element on other)",
+        "Content animates into view on scroll",
+        "Explains AI personalization capability clearly",
+        "Maintains luxury aesthetic with proper spacing"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Build 'How It Works' section with three interactive animated cards: 'Choose Occasion', 'Pick Your Style', and 'AI Creates the Outfit' that react on hover and animate on scroll into view",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Three animated cards: Choose Occasion, Pick Your Style, AI Creates the Outfit",
+          "Cards react on hover and animate on scroll"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three cards displayed in responsive grid layout",
+        "Each card has hover interaction (scale, shadow, or other effect)",
+        "Cards animate sequentially when scrolled into view",
+        "Cards maintain elegant, minimal design aesthetic"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Create interactive AI Outfit Recommendation form with occasion selector dropdown, style preference buttons (minimal, trendy, ethnic, streetwear), and color mood picker or budget slider",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Interactive fashion quiz-style form: Occasion selector, Style buttons (minimal, trendy, ethnic, streetwear), Color mood picker or budget slider"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes occasion dropdown with multiple options",
+        "Style preferences shown as selectable button group",
+        "Color mood picker or budget slider included as interactive input",
+        "Form has elegant, fashion-magazine aesthetic",
+        "All inputs have proper validation"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Implement animated loading state displaying 'Styling your look…' when AI recommendation form is submitted, followed by display of AI-generated outfit suggestion with stylist-style explanation text",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Animated loading state ('Styling your look…')",
+          "Display AI-generated outfit suggestion",
+          "Include stylist-style explanation text"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Loading animation displays immediately on form submission",
+        "Loading state has elegant animation (spinner, fade, or motion)",
+        "Backend generates outfit recommendation based on form inputs",
+        "Results display with outfit details and stylist explanation",
+        "Transition from loading to results is smooth"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Create 'Why StyleSense' section with three animated cards highlighting 'Generative AI Styling', 'Personalized Fashion Sense', and 'Reduced Choice Overload'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Animated cards highlighting: Generative AI Styling, Personalized Fashion Sense, Reduced Choice Overload"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Three feature cards with titles and descriptions",
+        "Cards animate on scroll into view",
+        "Consistent with overall luxury aesthetic",
+        "Responsive layout for mobile and desktop"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Build 'Business & Social Impact' section with clean design and large typography emphasizing 'Better shopping decisions', 'Confidence in fashion choices', and 'Sustainable styling habits'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Clean, elegant section with large typography",
+          "Better shopping decisions, Confidence in fashion choices, Sustainable styling habits"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section features large, dramatic typography",
+        "Three impact points clearly communicated",
+        "Generous white space and clean layout",
+        "Maintains elegant, aspirational tone"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Create 'Technology Stack' section as visual icon grid or horizontal scroll with hover interactions that reveal short technology explanations, avoiding traditional table layouts",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Visual icon grid or horizontal scroll",
+          "Hover reveals short explanations",
+          "Avoid boring table layouts"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Technologies displayed as icon grid or horizontal scrollable layout",
+        "Each technology has icon or visual representation",
+        "Hover reveals explanatory tooltip or overlay",
+        "Design is creative and engaging, not table-based",
+        "Includes relevant tech stack items (React, Motoko, Internet Computer)"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Implement 'Future Scope' section with cinematic horizontal scroll or carousel featuring 'Virtual Try-On', 'Trend Forecasting', and 'AI Wardrobe Planner'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Cinematic horizontal scroll or carousel: Virtual Try-On, Trend Forecasting, AI Wardrobe Planner"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Section uses horizontal scroll or carousel mechanism",
+        "Three future features displayed as cards or panels",
+        "Smooth scrolling or swiping interaction",
+        "Cinematic, high-end visual treatment",
+        "Works on both desktop and mobile"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Apply luxury fashion design system throughout entire site using color palette of ivory, beige, soft black, charcoal, and muted pastels with stylish modern typography, soft gradients, subtle shadows, and glassmorphism effects where suitable",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Color palette: ivory, beige, soft black, charcoal, muted pastels",
+          "Stylish modern typography (luxury fashion feel)",
+          "Soft gradients, subtle shadows, glassmorphism where suitable"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Consistent color palette applied across all sections",
+        "Typography feels luxurious and modern",
+        "Soft gradients and shadows used tastefully",
+        "Glassmorphism effects applied where appropriate",
+        "Overall aesthetic is cohesive and high-end"
+      ]
+    },
+    {
+      "id": "REQ-12",
+      "text": "Implement smooth scroll-based animations and micro-interactions on hover, click, and scroll throughout the website with generous white space and clean layouts",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Scroll-based animations and smooth transitions",
+          "Micro-interactions on hover, click, and scroll",
+          "Clean layouts with generous white space"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Smooth scroll behavior enabled globally",
+        "Elements animate on scroll into view",
+        "Hover states are polished and responsive",
+        "Click interactions have feedback animations",
+        "White space creates breathing room between sections",
+        "Animations are performant and not jarring"
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "text": "Ensure entire website is fully responsive with optimized layouts and interactions for both mobile and desktop viewports",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Fully responsive (mobile + desktop)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All sections adapt gracefully to mobile screens",
+        "Touch interactions work properly on mobile",
+        "Typography scales appropriately across devices",
+        "Grid layouts reflow for smaller screens",
+        "Navigation and interactions are thumb-friendly on mobile"
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "text": "Render generated fashion-related imagery as static assets from frontend/public/assets/generated including hero backgrounds, section visuals, and outfit recommendation imagery",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Images loaded from frontend/public/assets/generated directory",
+        "Hero section displays generated background or visual",
+        "Section visuals enhance storytelling",
+        "Outfit recommendation results display generated imagery",
+        "All images are optimized and load efficiently"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only React, TypeScript, Tailwind CSS, and React Query for frontend",
+    "Backend must use Motoko with single-actor architecture",
+    "Do not modify Internet Identity hooks or main.tsx",
+    "Do not edit files in frontend/src/components/ui",
+    "All generated images must be served as static assets from frontend/public/assets/generated",
+    "Do not use external databases or third-party authentication beyond Internet Identity"
+  ],
+  "nonGoals": [
+    "Integration with real fashion e-commerce platforms",
+    "Actual machine learning model training or deployment",
+    "User account system beyond Internet Identity",
+    "Payment processing or shopping cart functionality",
+    "Real-time collaboration features",
+    "Mobile app versions (React Native)"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Luxury fashion abstract background with soft gradients in ivory and beige tones (hero-bg.dim_1920x1080.png)",
+      "Minimal elegant fashion illustration for 'The Problem' section (problem-visual.dim_800x600.png)",
+      "Split-screen fashion AI concept visual with modern aesthetic (solution-visual.dim_1200x800.png)",
+      "Stylized icon for 'Choose Occasion' card (icon-occasion.dim_256x256.png)",
+      "Stylized icon for 'Pick Your Style' card (icon-style.dim_256x256.png)",
+      "Stylized icon for 'AI Creates the Outfit' card (icon-ai-outfit.dim_256x256.png)",
+      "Sample AI-generated outfit visualization showing coordinated clothing items (outfit-sample.dim_600x800.png)",
+      "Abstract visual for 'Generative AI Styling' feature (feature-ai.dim_400x400.png)",
+      "Abstract visual for 'Personalized Fashion Sense' feature (feature-personalized.dim_400x400.png)",
+      "Abstract visual for 'Reduced Choice Overload' feature (feature-choice.dim_400x400.png)"
+    ],
+    "edits": []
+  }
+}
